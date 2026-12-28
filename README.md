@@ -1,20 +1,20 @@
 # Hi, I am Wiktor
 
-Software engineer working on AI agent evaluation and LLM integration.
-4+ years building production software.
+Software engineer since 2022. Working on backend, LLM integrations and AI agent evaluation.
 
-- **Now:** building benchmark tasks and evaluating AI coding agents, finding where they fail and why
-- **Before:** led development of an LLM-powered platform at Localhost Software House; shipped internal tooling at Oliver Wyman
+- **Now:** building benchmark tasks and evaluating AI coding agents, finding where they fail and why.
+- **Recently:** backend contract at MasterBorn (Python, AWS).
+- **Before:** led development of an LLM-powered platform at Localhost Software House. Shipped internal tooling at Oliver Wyman.
 
 ## Projects
-- [bskykeywords.com](https://bskykeywords.com) - free Bluesky keyword analytics, 100+ monthly active users (Next.js, TypeScript)
-- [Travel Agent Job Board](https://travelagentjobs.wiksien.com) - full-stack job marketplace demo (Ruby on Rails, PostgreSQL)
+- [bskykeywords.com](https://bskykeywords.com) - free Bluesky keyword analytics, 1.4k visitors in the past year, recommended to educators at the 2026 Stukent Digital Summit (Next.js, TypeScript).
+- [Coding agent evaluation study](https://osf.io/z86w3) (in progress) - can coding agents cross-check two sources of truth, like docs and code? Pre-registered on OSF.
 
 ## Open source
-- **Gumroad** - fixed two production UI bugs, both merged and deployed:
+- **Gumroad** - fixed two production UI bugs, both merged:
   1. Dark-mode rendering issue ([#516](https://github.com/antiwork/gumroad/pull/516))
   2. Broken footers consolidated into one ([#573](https://github.com/antiwork/gumroad/pull/573))
-- **RedwoodJS** - contributor to [redwoodjs/graphql](https://github.com/redwoodjs/graphql)
+- **RedwoodJS** - small docs fixes ([redwoodjs/graphql](https://github.com/redwoodjs/graphql))
 
 ## Contact
-wiktorsienkiewicz12345@gmail.com · [LinkedIn](https://linkedin.com/in/wiksien) 
+wiktor@wiksien.com · [LinkedIn](https://linkedin.com/in/wiksien)
